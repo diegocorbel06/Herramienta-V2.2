@@ -1,0 +1,9 @@
+{
+  "name": "herramienta-registro-corbel-tests",
+  "version": "1.0.0",
+  "description": "Test runner for Herramienta-de-Registro-CORBEL",
+  "private": true,
+  "dependencies": {
+    "jsdom": "^22.1.0"
+  }
+}
